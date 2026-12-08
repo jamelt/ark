@@ -1,0 +1,23 @@
+/* Just enough layout for the drill, plus exit animations so it also covers presence (parts stay mounted until the
+   animation ends). */
+[hidden] { display: none !important; }
+body { font-family: system-ui, sans-serif; margin: 2rem; }
+main > section { display: flex; flex-direction: column; align-items: flex-start; gap: 1rem; }
+.button, .input, .select-trigger { font: inherit; padding: 0.25rem 0.75rem; }
+.switch-root { display: inline-flex; align-items: center; gap: 0.5rem; }
+.switch-control { width: 2rem; height: 1rem; border-radius: 1rem; background: #999; display: inline-flex; padding: 2px; }
+.switch-control[data-state='checked'] { background: #264; justify-content: flex-end; }
+.switch-control[data-focus-visible] { outline: 2px solid #36c; }
+.switch-thumb { width: 1rem; height: 1rem; border-radius: 50%; background: white; }
+.dialog-backdrop { position: fixed; inset: 0; background: rgb(0 0 0 / 0.4); }
+.dialog-positioner { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; }
+.dialog-content { background: white; padding: 1.5rem; display: flex; flex-direction: column; gap: 1rem; }
+.select-content, .menu-content { background: white; border: 1px solid #ccc; padding: 0.25rem; }
+.select-item[data-highlighted], .menu-item[data-highlighted] { background: #def; }
+.field-root { display: flex; flex-direction: column; gap: 0.25rem; }
+.field-error-text { color: #b00; }
+.toast-root { background: white; border: 1px solid #ccc; padding: 0.75rem; display: flex; gap: 1rem; }
+[data-state='closed']:is(.dialog-backdrop, .dialog-content, .select-content, .menu-content) {
+  animation: smoke-fade-out 150ms forwards;
+}
+@keyframes smoke-fade-out { to { opacity: 0; } }

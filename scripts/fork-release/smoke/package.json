@@ -1,0 +1,17 @@
+{
+  "name": "ark-solid-smoke",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@12.27.0",
+  "dependencies": {
+    "@ark-ui/solid": "file:../ark-ui-solid.tgz",
+    "@solidjs/web": "2.0.5",
+    "solid-js": "2.0.5"
+  },
+  "devDependencies": {
+    "@solidjs/vite-plugin": "3.0.1",
+    "playwright-core": "1.61.1",
+    "typescript": "5.9.3",
+    "vite": "8.4.1"
+  }
+}
